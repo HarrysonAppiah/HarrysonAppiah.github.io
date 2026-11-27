@@ -9,6 +9,7 @@ image: /assets/images/monday-musings/teacher-banner.jpg
 There are certain chapters in life that you do not fully appreciate until you have turned the page. Teaching was one of those chapters for me.
 
 I spent a number of years teaching chemistry at the high school level. At the time, I thought my primary responsibility was to introduce young minds to the mysteries of atoms, chemical bonds, reaction mechanisms, and the occasional headache that came with balancing chemical equations. I was the teacher, after all. I was supposed to be the one imparting knowledge, correcting misconceptions, setting examinations, and preparing students for the next stage of their lives.
+<!--more-->
 
 But looking back, I realize that the exchange was never one-sided. My students taught me far more than I probably realized at the time.
 
