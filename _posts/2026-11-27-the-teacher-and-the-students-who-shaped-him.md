@@ -3,6 +3,7 @@ layout: post
 title: "Before I Became Prof: The Students Who Saw"
 date: 2026-11-27
 categories: [Monday Musings]
+image: /assets/images/monday-musings/teacher-banner.jpg
 ---
 
 There are certain chapters in life that you do not fully appreciate until you have turned the page. Teaching was one of those chapters for me.
