@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Teacher and the Students Who Shaped Him"
+title: "Before I Became Prof: The Students Who Saw"
 date: 2026-11-27
 categories: [Monday Musings]
 ---
