@@ -4,7 +4,6 @@ title: "Monday Musings | The Wounds of Honor are Self-inflicted"
 date: 2026-11-9
 categories: [Monday Musings, Reflection]
 tags: [work, cost of silence, education, society, philosophy]
-excerpt: "The Cost of Convenient Silence"
 ---
 
 *Sometimes, the greatest betrayal of our principles is not what we do, but what we allow.*
@@ -14,7 +13,7 @@ I was watching the movie *Last Knights* when, approximately 26 minutes into the 
 Morgan Freeman, playing Bartok, is brought before the emperor to answer for attacking a minister, Geza Mott. The apparent crime is violence against a government official. The actual offence, however, is his refusal to participate in the minister's corruption by paying a bribe.
 
 What follows is not an ordinary courtroom defence. It is a confession, an indictment of political corruption, and perhaps more importantly, an examination of the moral failures of those who enable it.
-<!--more-->
+
 
 Bartok makes a speech that I believe deserves to be revisited by our generation. Although minimally edited in places, the following retains the original meaning of his words:
 
