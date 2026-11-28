@@ -9,6 +9,7 @@ image: /assets/images/monday-musings/James-Baldwin-master-brewer.jpg
 There is a distillery in our brains.
 
 Lade Worsonu’s *The Master Brewer* begins with this simple but powerful image. Our lives, he suggests, are made from the things we experience—the victories, disappointments, uncertainty, luck, loss, and everything in between.
+<!--more-->
 
 > *“There is a distillery in our brains  
 > Its cane and malt, its hops and grains  
