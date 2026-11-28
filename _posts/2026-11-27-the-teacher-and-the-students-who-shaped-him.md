@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Before I Became, the Students Who Saw"
+title: "Before I became the Students Who Saw"
 date: 2026-11-27
 categories: [Monday Musings]
 image: /assets/images/monday-musings/teacher-banner.jpg
@@ -87,11 +87,16 @@ You might have thought you were simply giving your chemistry teacher a hard time
   <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-1.jpg"
        alt=" Some lab moments"
        style="width:100%; border-radius:8px;">
-  < figcaption> Some lab moments.</figcaption>
+  < figcaption>Some lab moments.</figcaption>
 </figure>
 
 
-
+<figure>
+  <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-2.jpg"
+       alt="A lab moment from my years teaching chemistry"
+       style="width:100%; border-radius:8px;">
+  <figcaption>A lab moment from my teaching days.</figcaption>
+</figure>
 
 
 **Sometimes, the teacher leaves the classroom, but the lessons never really end.**
