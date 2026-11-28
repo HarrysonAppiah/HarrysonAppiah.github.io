@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Before I Became Prof: The Students Who Saw"
+title: "Before I Became, the Students Who Saw"
 date: 2026-11-27
 categories: [Monday Musings]
 image: /assets/images/monday-musings/teacher-banner.jpg
@@ -80,5 +80,18 @@ You might have thought you were simply giving your chemistry teacher a hard time
        style="width:100%; border-radius:8px;">
   <figcaption>To my former students: thank you for being part of my story.</figcaption>
 </figure>
+
+***Some lab moments***
+
+<figure>
+  <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-1.jpg"
+       alt=" Some lab moments"
+       style="width:100%; border-radius:8px;">
+  < figcaption> Some lab moments.</figcaption>
+</figure>
+
+
+
+
 
 **Sometimes, the teacher leaves the classroom, but the lessons never really end.**
