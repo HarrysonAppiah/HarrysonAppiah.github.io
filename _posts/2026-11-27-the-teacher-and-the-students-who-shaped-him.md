@@ -83,7 +83,6 @@ You might have thought you were simply giving your chemistry teacher a hard time
 
 ***Some lab moments***
 
-***Some lab moments***
 
 <div class="lab-moments-grid">
 
