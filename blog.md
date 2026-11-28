@@ -1,4 +1,3 @@
-
 <h2>Beyond the Noise</h2>
 
 <p style="max-width: 700px;">
