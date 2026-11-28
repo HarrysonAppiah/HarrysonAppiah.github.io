@@ -27,7 +27,7 @@ One of the things that makes me particularly happy today is seeing some of those
 
 And then there were the nicknames!
 
-Long before I ever seriously entertained the idea of pursuing a PhD, some of my students had already started calling me *Prof. Prof!* I used to find it amusing. At the time, I had no idea that I would eventually find myself pursuing doctoral studies. Perhaps they saw something in me that I had not yet fully recognized in myself. Maybe it was the way I approached teaching, the enthusiasm with which I discussed certain topics, or the seriousness with which I treated academic pursuits. Whatever it was, they had apparently assigned me a title long before I had earned it.
+Long before I ever seriously entertained the idea of pursuing a PhD, some of my students had already started calling me *Dr,Dr!,* *Prof. Prof!* I used to find it amusing. At the time, I had no idea that I would eventually find myself pursuing doctoral studies. Perhaps they saw something in me that I had not yet fully recognized in myself. Maybe it was the way I approached teaching, the enthusiasm with which I discussed certain topics, or the seriousness with which I treated academic pursuits. Whatever it was, they had apparently assigned me a title long before I had earned it.
 
 Then there was *Dipole-Dipole.*
 
