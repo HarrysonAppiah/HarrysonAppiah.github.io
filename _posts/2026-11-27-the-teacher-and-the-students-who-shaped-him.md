@@ -81,33 +81,42 @@ You might have thought you were simply giving your chemistry teacher a hard time
   <figcaption>To my former students: thank you for being part of my story.</figcaption>
 </figure>
 
-***Some lab moments***
 
 
-<div class="lab-moments-grid">
 
-  <figure>
+
+
+
+<p><strong>Some lab moments</strong></p>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; width: 100%; margin: 25px 0;">
+
+  <figure style="margin: 0; min-width: 0;">
     <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-1.jpg"
-         alt="A lab moment from my teaching days">
-    <figcaption>A lab moment from my teaching days.</figcaption>
+         alt="A lab moment from my teaching days"
+         style="display: block; width: 100%; height: 250px; object-fit: cover; border-radius: 8px;">
+    <figcaption style="text-align: center; margin-top: 8px;">A lab moment from my teaching days.</figcaption>
   </figure>
 
-  <figure>
+  <figure style="margin: 0; min-width: 0;">
     <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-2.jpg"
-         alt="A lab moment from my years teaching chemistry">
-    <figcaption>A lab moment from my teaching days.</figcaption>
+         alt="A lab moment from my years teaching chemistry"
+         style="display: block; width: 100%; height: 250px; object-fit: cover; border-radius: 8px;">
+    <figcaption style="text-align: center; margin-top: 8px;">A lab moment from my teaching days.</figcaption>
   </figure>
 
-  <figure>
+  <figure style="margin: 0; min-width: 0;">
     <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-3.jpg"
-         alt="A lab moment from my years teaching chemistry">
-    <figcaption>A lab moment from my teaching days.</figcaption>
+         alt="A lab moment from my years teaching chemistry"
+         style="display: block; width: 100%; height: 250px; object-fit: cover; border-radius: 8px;">
+    <figcaption style="text-align: center; margin-top: 8px;">A lab moment from my teaching days.</figcaption>
   </figure>
 
-  <figure>
+  <figure style="margin: 0; min-width: 0;">
     <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-4.jpg"
-         alt="A lab moment from my years teaching chemistry">
-    <figcaption>A lab moment from my teaching days.</figcaption>
+         alt="A lab moment from my years teaching chemistry"
+         style="display: block; width: 100%; height: 250px; object-fit: cover; border-radius: 8px;">
+    <figcaption style="text-align: center; margin-top: 8px;">A lab moment from my teaching days.</figcaption>
   </figure>
 
 </div>
