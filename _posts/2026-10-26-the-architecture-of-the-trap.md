@@ -4,7 +4,7 @@ title: "The Architecture of the Trap"
 date: 2026-10-23
 categories: [Monday Musings]
 permalink: /monday-musings/architecture-of-the-trap/
-excerpt: "What was once a human necessity now wears the costume of prestige, auctioned to the highest bidder"
+
 ---
 
 I grieve a society that has perfected the art of selling necessities back to the people who need them.
@@ -15,6 +15,7 @@ At nearly 7% interest, the house you buy may outlive the years you spend paying 
 
 What was once a human necessity now wears the costume of prestige, auctioned to the highest bidder.
 
+<!--more-->
 
 The lender takes a share, the market takes a share, and time collects what remains of us.
 
