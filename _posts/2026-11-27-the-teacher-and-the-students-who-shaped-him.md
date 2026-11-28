@@ -83,35 +83,34 @@ You might have thought you were simply giving your chemistry teacher a hard time
 
 ***Some lab moments***
 
-<figure>
-  <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-1.jpg"
-       alt=" Some lab moments"
-       style="width:100%; border-radius:8px;">
-  <figcaption>A lab moment from my teaching days.</figcaption>
-</figure>
+***Some lab moments***
 
+<div class="lab-moments-grid">
 
-<figure>
-  <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-2.jpg"
-       alt="A lab moment from my years teaching chemistry"
-       style="width:100%; border-radius:8px;">
-  <figcaption>A lab moment from my teaching days.</figcaption>
-</figure>
+  <figure>
+    <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-1.jpg"
+         alt="A lab moment from my teaching days">
+    <figcaption>A lab moment from my teaching days.</figcaption>
+  </figure>
 
+  <figure>
+    <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-2.jpg"
+         alt="A lab moment from my years teaching chemistry">
+    <figcaption>A lab moment from my teaching days.</figcaption>
+  </figure>
 
-<figure>
-  <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-3.jpg"
-       alt="A lab moment from my years teaching chemistry"
-       style="width:100%; border-radius:8px;">
-  <figcaption>A lab moment from my teaching days.</figcaption>
-</figure>
+  <figure>
+    <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-3.jpg"
+         alt="A lab moment from my years teaching chemistry">
+    <figcaption>A lab moment from my teaching days.</figcaption>
+  </figure>
 
+  <figure>
+    <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-4.jpg"
+         alt="A lab moment from my years teaching chemistry">
+    <figcaption>A lab moment from my teaching days.</figcaption>
+  </figure>
 
-<figure>
-  <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-4.jpg"
-       alt="A lab moment from my years teaching chemistry"
-       style="width:100%; border-radius:8px;">
-  <figcaption>A lab moment from my teaching days.</figcaption>
-</figure>
+</div>
 
 **Sometimes, the teacher leaves the classroom, but the lessons never really end.**
