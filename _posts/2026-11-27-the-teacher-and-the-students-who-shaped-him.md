@@ -87,7 +87,7 @@ You might have thought you were simply giving your chemistry teacher a hard time
   <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-1.jpg"
        alt=" Some lab moments"
        style="width:100%; border-radius:8px;">
-  < figcaption>Some lab moments.</figcaption>
+  <figcaption>A lab moment from my teaching days.</figcaption>
 </figure>
 
 
