@@ -1,6 +1,14 @@
 
 <h2>Beyond the Noise</h2>
 
+<!-- Monday Musings Banner -->
+<div style="width:100%; margin: 20px 0 30px;">
+  <img
+    src="{{ '/assets/images/monday%20musings/monday.jpg' | relative_url }}"
+    alt="Monday Musings – Thinking out loud about society and culture"
+    style="width:100%; height:auto; display:block; border-radius:8px;">
+</div>
+
 <p style="max-width: 700px;">
 A space for thinking out loud about society, culture, and the things that often go unnoticed. Through songs, poems, memes, stories, and everyday observations, I explore the contradictions, frustrations, and absurdities of modern life and the questions they leave us asking.
 </p>
