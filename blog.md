@@ -1,5 +1,4 @@
 ---
-layout: post
 categories: [Monday Musings]
 image: /assets/images/monday-musings/monday.jpg
 ---
