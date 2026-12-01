@@ -4,7 +4,7 @@
 <!-- Monday Musings Banner -->
 <div style="width:100%; margin: 20px 0 30px;">
   <img
-    src="{{ '/assets/images/monday%20musings/monday.jpg' | relative_url }}"
+    src="{{ '/assets/images/monday-musings/monday.jpg' | relative_url }}"
     alt="Monday Musings – Thinking out loud about society and culture"
     style="width:100%; height:auto; display:block; border-radius:8px;">
 </div>
