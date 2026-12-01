@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Before I became, the Students Who Saw"
+title: "Before I became: The Students Who Saw"
 date: 2026-11-27
 categories: [Monday Musings]
 image: /assets/images/monday-musings/teacher-banner.jpg
