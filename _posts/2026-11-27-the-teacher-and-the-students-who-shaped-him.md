@@ -116,8 +116,7 @@ You might have thought you were simply giving your chemistry teacher a hard time
     <img src="/assets/images/monday-musings/teacher-memories/some-lab-moments-4.jpg"
          alt="A lab moment from my years teaching chemistry"
          style="display: block; width: 100%; height: 250px; object-fit: cover; border-radius: 8px;">
-    <figcaption style="text-align: center; margin-top: 8px;">A lab moment from my teaching days.</figcaption>
-  </figure>
+    
 
 </div>
 
