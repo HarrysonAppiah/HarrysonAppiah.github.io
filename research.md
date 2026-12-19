@@ -5,10 +5,11 @@ permalink: /research/
 ---
 
 # 🔬 Research Overview
-
 My research focuses on the **chemical transformation of heterogeneous waste streams** — particularly municipal solid waste (MSW) and lignocellulosic biomass — into value-added chemicals, functional materials, and recoverable polymers. I work at the interface of materials chemistry, reaction engineering, and green solvent systems, with an emphasis on mechanistic understanding, selective chemical conversion, and structure–property relationships.
 
-The central goal is to develop scalable, chemically driven pathways that convert complex, contaminated feedstocks into platform chemicals and materials with defined molecular and morphological characteristics.
+A major milestone in my research career is my contribution to the publication, **[Upcycling municipal solid waste to polymers and bioethanol](https://www.nature.com/articles/s44286-026-00468-y)**, in *Nature Chemical Engineering* (2026). The study demonstrates an integrated approach to recovering polyolefin plastics from mixed municipal solid waste while converting the remaining biogenic fraction into bioethanol. This work reflects my broader research interest in developing integrated pathways for waste valorization, polymer recovery, and sustainable resource utilization.
+
+The central goal of my research is to develop scalable, chemically driven pathways that convert complex, contaminated feedstocks into platform chemicals and materials with defined molecular and morphological characteristics.
 
 ---
 
