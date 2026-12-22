@@ -4,8 +4,6 @@ title: "Publications"
 permalink: /publications/
 ---
 
-## PEER-REVIEWED JOURNAL ARTICLES
-
 1. **Ra, E., Cortés-Peña, Y., Rivera-Kohr, D., Appiah, H., et al. (2026).** [Upcycling municipal solid waste to polymers and bioethanol](https://www.nature.com/articles/s44286-026-00468-y). *Nature Chemical Engineering*.
 
 2. Appiah, H., Asamoah, P., & McDonald, A. (2026). [Waste-to-energy technologies and their role in municipal solid waste management](https://doi.org/10.3390/recycling11030056). *Recycling*, 11(3), 56.
